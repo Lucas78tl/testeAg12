@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="testeAg12/testeAg12.csproj">
+    <Deploy />
+  </Project>
+</Solution>
